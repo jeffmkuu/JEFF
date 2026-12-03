@@ -1035,6 +1035,30 @@ nav a:focus-visible{
     color:#00ff99;
 }
 
+/* SERVICE IMAGES (top of each service box) */
+
+.service-img{
+    display:block;
+    width:calc(100% + 60px);      /* box padding is 30px each side */
+    max-width:none;
+    height:170px;
+    margin:-30px -30px 22px -30px; /* pulls the image to the box edges */
+    object-fit:cover;
+    border-radius:12px 12px 0 0;   /* matches the box corners */
+    border-bottom:1px solid #00ffff;
+    transition:0.5s;
+}
+
+.service-box:hover .service-img{
+    filter:brightness(1.15);
+}
+
+@media(max-width:900px){
+    .service-img{
+        height:150px;
+    }
+}
+
 #hire-status.error{
     color:#ff7a7a;
 }
